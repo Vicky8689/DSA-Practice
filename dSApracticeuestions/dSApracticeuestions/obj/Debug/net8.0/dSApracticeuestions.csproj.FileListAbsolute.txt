@@ -12,3 +12,4 @@ E:\Vky\DSA\dSApracticeuestions\dSApracticeuestions\obj\Debug\net8.0\refint\dSApr
 E:\Vky\DSA\dSApracticeuestions\dSApracticeuestions\obj\Debug\net8.0\dSApracticeuestions.pdb
 E:\Vky\DSA\dSApracticeuestions\dSApracticeuestions\obj\Debug\net8.0\dSApracticeuestions.genruntimeconfig.cache
 E:\Vky\DSA\dSApracticeuestions\dSApracticeuestions\obj\Debug\net8.0\ref\dSApracticeuestions.dll
+E:\Vky\DSA\dSApracticeuestions\dSApracticeuestions\obj\Debug\net8.0\dSApracticeuestions.sourcelink.json

@@ -12,6 +12,7 @@ using dSApracticeuestions.L37_SubsetAndSubSequence;
 using dSApracticeuestions.NewSeries_Java;
 using dSApracticeuestions.NewSeries_Java_;
 using System.Security.Cryptography;
+using System.Text;
 
 namespace dsaPrctive
 {
@@ -241,6 +242,15 @@ namespace dsaPrctive
             L_51_ReverseSantance.ReverseSentsance("The  sky is blue ");
             L_51_ReverseSantance.getMostOccrenceCharin("😀😀😀😁😁");
             L_51_ReverseSantance.getMostOccrenceCharM2("testsample");
+            //L_52_StringProbalam.RemoveOccurenceofSubString("daabcbaabcbc","abc");
+            L_52_StringProbalam.RemoveOccurenceofSubString("ccctltctlltlb", "ctl");
+
+           
+               
+
+            
+
+
             #endregion
 
         }

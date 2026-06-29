@@ -7,8 +7,15 @@
       "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_52_stringprobalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_52_stringprobalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_51_reversesantance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_51_reversesantance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vicky.yadav\\AppData\\Local\\SourceServer\\0032d7b732c38b8d21928805be71bd2d6548621d71cd0bbd36f2886bdc4eb87d\\StringBuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_50_unboundedsortedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,7 +61,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Bookmark",
@@ -83,31 +90,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "L_51_ReverseSantance.cs",
-              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
-              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
-              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
-              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
-              "ViewState": "AgIAAHoAAAAAPjMzMzPrv4kAAAAbAAAAAAAAAA==",
+              "Title": "L_52_StringProbalam.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_52_StringProbalam.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_52_StringProbalam.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_52_StringProbalam.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_52_StringProbalam.cs",
+              "ViewState": "AgIAAAcAAADUzMzMzIwvwA4AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-25T05:33:18.01Z",
+              "WhenOpened": "2026-06-29T05:39:33.661Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "L_47_SingleNonDuplicateElement.cs",
-              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
-              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
-              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
-              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
-              "ViewState": "AgIAAAsAAABwMDMzM7MiwC4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-10T06:54:18.989Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "L_46_SearchInNearlySorted.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_46_SearchInNearlySorted.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_46_SearchInNearlySorted.cs",
@@ -119,7 +114,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "L_45_Paratha.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_45_Paratha.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_45_Paratha.cs",
@@ -131,7 +126,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "L_44_EKO_Tree.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_44_EKO_Tree.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_44_EKO_Tree.cs",
@@ -147,16 +142,52 @@
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\Program.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\Program.cs",
-              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\Program.cs",
-              "RelativeToolTip": "dSApracticeuestions\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBIAAAARAAAAAAAAAA==",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\Program.cs*",
+              "RelativeToolTip": "dSApracticeuestions\\Program.cs*",
+              "ViewState": "AgIAAO0AAAAAmpmZmZkuwPkAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-26T04:25:55.347Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "L_47_SingleNonDuplicateElement.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "ViewState": "AgIAAAsAAABwMDMzM7MiwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T06:54:18.989Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "L_51_ReverseSantance.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "ViewState": "AgIAAGoAAADgzMzMzGwywGsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T05:33:18.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StringBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\vicky.yadav\\AppData\\Local\\SourceServer\\0032d7b732c38b8d21928805be71bd2d6548621d71cd0bbd36f2886bdc4eb87d\\StringBuilder.cs",
+              "ToolTip": "C:\\Users\\vicky.yadav\\AppData\\Local\\SourceServer\\0032d7b732c38b8d21928805be71bd2d6548621d71cd0bbd36f2886bdc4eb87d\\StringBuilder.cs",
+              "ViewState": "AgIAAMgDAAAAAAAAAAD4v9QDAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T06:25:11.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "L_50_UnboundedSortedarray.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_50_UnboundedSortedarray.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_50_UnboundedSortedarray.cs",
@@ -168,7 +199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "L_43_AggressiveCow.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_43_AggressiveCow.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_43_AggressiveCow.cs",
@@ -180,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "L_42_PaintersPartition.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_42_PaintersPartition.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_42_PaintersPartition.cs",
@@ -192,7 +223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "L_41_BookAllocation.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_41_BookAllocation.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_41_BookAllocation.cs",
@@ -204,7 +235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "L_40_BinarySearchOnAnswerPattern.cs",
               "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_40_BinarySearchOnAnswerPattern.cs",
               "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_40_BinarySearchOnAnswerPattern.cs",
