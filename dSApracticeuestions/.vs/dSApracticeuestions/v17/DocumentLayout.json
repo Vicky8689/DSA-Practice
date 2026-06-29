@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Vky\\DSA\\dSApracticeuestions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_51_reversesantance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_51_reversesantance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_50_unboundedsortedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_50_unboundedsortedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_47_singlenonduplicateelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_47_singlenonduplicateelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_46_searchinnearlysorted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_46_searchinnearlysorted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_44_eko_tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_44_eko_tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_43_aggressivecow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_43_aggressivecow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_41_bookallocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_41_bookallocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_42_painterspartition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_42_painterspartition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_40_binarysearchonanswerpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_40_binarysearchonanswerpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|e:\\vky\\dsa\\dsapracticeuestions\\dsapracticeuestions\\newseries(java)\\l_45_paratha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABBAD745-0DC0-488B-B814-461A9171E45A}|dSApracticeuestions\\dSApracticeuestions.csproj|solutionrelative:dsapracticeuestions\\newseries(java)\\l_45_paratha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "L_47_SingleNonDuplicateElement.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_47_SingleNonDuplicateElement.cs",
+              "ViewState": "AgIAAAsAAABwMDMzM7MiwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T06:54:18.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "L_46_SearchInNearlySorted.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_46_SearchInNearlySorted.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_46_SearchInNearlySorted.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_46_SearchInNearlySorted.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_46_SearchInNearlySorted.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T09:42:45.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "L_45_Paratha.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_45_Paratha.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_45_Paratha.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_45_Paratha.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_45_Paratha.cs",
+              "ViewState": "AgIAACAAAAAAYmZmZmbyvykAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T06:19:26.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "L_44_EKO_Tree.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_44_EKO_Tree.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_44_EKO_Tree.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_44_EKO_Tree.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_44_EKO_Tree.cs",
+              "ViewState": "AgIAAAAAAACPYWZmZuYcwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T06:44:12.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\Program.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\Program.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\Program.cs",
+              "RelativeToolTip": "dSApracticeuestions\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:25:55.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "L_51_ReverseSantance.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_51_ReverseSantance.cs",
+              "ViewState": "AgIAAHoAAAAAPjMzMzPrv4kAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T05:33:18.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "L_50_UnboundedSortedarray.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_50_UnboundedSortedarray.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_50_UnboundedSortedarray.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_50_UnboundedSortedarray.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_50_UnboundedSortedarray.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T05:15:17.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "L_43_AggressiveCow.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_43_AggressiveCow.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_43_AggressiveCow.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_43_AggressiveCow.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_43_AggressiveCow.cs",
+              "ViewState": "AgIAAAMAAADwmJmZmZkWwAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T05:51:41.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "L_42_PaintersPartition.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_42_PaintersPartition.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_42_PaintersPartition.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_42_PaintersPartition.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_42_PaintersPartition.cs",
+              "ViewState": "AgIAAAgAAABIzMzMzEwxwA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:26:58.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "L_41_BookAllocation.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_41_BookAllocation.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_41_BookAllocation.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_41_BookAllocation.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_41_BookAllocation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:26:02.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "L_40_BinarySearchOnAnswerPattern.cs",
+              "DocumentMoniker": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_40_BinarySearchOnAnswerPattern.cs",
+              "RelativeDocumentMoniker": "dSApracticeuestions\\NewSeries(Java)\\L_40_BinarySearchOnAnswerPattern.cs",
+              "ToolTip": "E:\\Vky\\DSA\\dSApracticeuestions\\dSApracticeuestions\\NewSeries(Java)\\L_40_BinarySearchOnAnswerPattern.cs",
+              "RelativeToolTip": "dSApracticeuestions\\NewSeries(Java)\\L_40_BinarySearchOnAnswerPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:25:43.004Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
