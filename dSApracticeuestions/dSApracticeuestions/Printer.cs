@@ -8,7 +8,7 @@ namespace dSApracticeuestions
 {
     public static class Printer
     {
-        public static void PrinArray(int[] arr)
+        public static void PrinArray<T>(T[] arr)
         {
             Console.Write("Array :[ ");
             foreach (var item in arr) {
@@ -18,6 +18,17 @@ namespace dSApracticeuestions
             
 
         }
+        //public static void PrinArray(string[] arr)
+        //{
+        //    Console.Write("Array :[ ");
+        //    foreach (var item in arr)
+        //    {
+        //        Console.Write(item + " ");
+        //    }
+        //    Console.WriteLine("]");
+
+
+        //}
         public static void PrinArray(int[] arr,int s,int e)
         {
             Console.Write("Array :[");

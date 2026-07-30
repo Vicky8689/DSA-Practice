@@ -225,7 +225,6 @@ namespace dsaPrctive
             Console.WriteLine("------------------------- EKO SPOJ Min Max Pattern-----------------------------------");
             L_44_EKO_Tree.saveTree([4, 42 ,40 ,26 ,46], 20);
 
-
             Console.WriteLine("------------------------- Make Paratha Min Max Pattern-----------------------------------");
             L_45_Paratha.minimumTimeToCookParatha([1,2,3,4],4,10);
 
@@ -243,12 +242,44 @@ namespace dsaPrctive
             L_51_ReverseSantance.getMostOccrenceCharin("😀😀😀😁😁");
             L_51_ReverseSantance.getMostOccrenceCharM2("testsample");
             //L_52_StringProbalam.RemoveOccurenceofSubString("daabcbaabcbc","abc");
-            L_52_StringProbalam.RemoveOccurenceofSubString("ccctltctlltlb", "ctl");
+            L_52_StringProbalam.RemoveOccurenceofSubString("ccctltctlltlb", "ctl"); //also we can use removal of suffix
+            L_52_StringProbalam.isPermutationPresent("ccctltctlltlb", "ctl");
+            //  L_52_StringProbalam.IsValidString("{b}[a] [{(z)}] ");
+            L_52_StringProbalam.IsValidString("");                          // True
+            Console.WriteLine("------------------------- Compress  String -----------------------------------");
+            L_53_StringProbalam.CompresString(['a','a','b','b','b','c','d','d']);
 
-           
-               
 
-            
+            L_54_Recursoin_D1.PrintNumbern1(10);
+           L_54_Recursoin_D1.PrintNumber1N(10);
+            L_54_Recursoin_D1.SumOfFirstN(10);
+            // Console.WriteLine(L_54_Recursoin_D1.SumOfFirstN(10));
+            //Console.WriteLine(L_54_Recursoin_D1.FactorialOfN(5));
+            //  L_54_Recursoin_D1.FibonacciSeries(10);
+            int[] arr1 = {1,2,3,4,5,6,7,8,9,10 }; 
+            L_54_Recursoin_D1.ReverseArray( arr1 ,0,arr1.Length-1);
+            Printer.PrinArray(arr1);
+           var tp = L_54_Recursoin_D1.ArrayMinMax([2, 3, 1, 7, 30, 2, 10, 4]);
+            Console.WriteLine($"the min is {tp.min} and max {tp.max}");
+            Console.WriteLine(L_54_Recursoin_D1.BinarySearch([2], 0, 1, 0));
+            Console.WriteLine(L_54_Recursoin_D1.OccuranceOfTarget([2,3,1,2,3,2,6,2], 0,3));
+            Console.WriteLine(L_54_Recursoin_D1.printDigit(123));
+            L_54_Recursoin_D1.printDigit(123);
+            Console.WriteLine("===============climbing stairs====================");
+            L_56_Recursoin.ClimbingStairs(4);
+            Console.WriteLine("===============Subsequence of string ====================");
+            L_59_SubsequenceOfString.AllSubSequence("abc");
+
+            L_60_HouseRobber.MaxRobberAmount([1,2,3,1]);
+            L_61_CoinchangeII.WayToCreatCoin(5, new int[] { 1, 2, 5 });
+            Console.WriteLine("===============JumpGame PetrolPump ====================");
+
+            L_65_JumpGame.CanIReachToGoal([2, 3, 1, 1, 4]);      // True
+            L_53_StringProbalam.LongetUniqueSubSequence("abcabcbb");   // 3 -> "abc"
+            L_70_PermutationOfString.GetAllPerMututation("abc");
+
+
+
 
 
             #endregion
