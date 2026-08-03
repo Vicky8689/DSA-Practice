@@ -174,7 +174,7 @@ namespace dsaPrctive
             L_31_MissingElement.MissingElementOfArray(5);
 
             Console.WriteLine("---------------------- MaximumSubArray (Kadans Algo )----------------------");
-            L_32_kedens.MaximumSubArray([-2,1,-3,4,-1,2,1,-5,4]);
+            L_32_kedens.MaximumSubArray([-2,1,-3,4,-1,2,1,-5,4]);// donot cary -ve number and updat sum
 
             Console.WriteLine("---------------------- 2D Array printing the sum of each row----------------------");
 
@@ -277,11 +277,7 @@ namespace dsaPrctive
             L_65_JumpGame.CanIReachToGoal([2, 3, 1, 1, 4]);      // True
             L_53_StringProbalam.LongetUniqueSubSequence("abcabcbb");   // 3 -> "abc"
             L_70_PermutationOfString.GetAllPerMututation("abc");
-
-
-
-
-
+            L_35_sortingAlgoRithems.QuickSort([2,3,41,2,40,7]);
             #endregion
 
         }
